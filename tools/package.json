@@ -1,0 +1,23 @@
+{
+  "name": "brewers-coffee-tools",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "vendor": "node vendor.mjs",
+    "dev": "node dev-server.mjs ../site 5195",
+    "verify": "node verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/playfair-display": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.2.0",
+    "three": "^0.187.0"
+  },
+  "private": true
+}

@@ -1,0 +1,6 @@
+node_modules/
+_shots/
+tools/check-out/
+__pycache__/
+# raw and cleaned Gemini images (about 54 MB); the site uses the web-sized copies in site/img/photo
+image-prompts/
